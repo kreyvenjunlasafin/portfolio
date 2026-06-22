@@ -1,0 +1,10 @@
+{
+  "name": "appcraft-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio website for AppCraft Studio - mobile app developer",
+  "scripts": {
+    "dev": "npx http-server . -p 3000 -c-1",
+    "start": "npx http-server . -p 3000 -c-1"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "AppCraft Portfolio",
+  "description": "Static portfolio website for a mobile app developer",
+  "type": "static-site",
+  "tags": ["html", "css", "javascript", "portfolio", "vanilla"],
+  "commands": {
+    "dev": "npx http-server . -p 3000 -c-1",
+    "build": null,
+    "test": null,
+    "lint": null,
+    "typecheck": null
+  },
+  "lint": false,
+  "test": false,
+  "format": false,
+  "install": null
+}
